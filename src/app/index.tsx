@@ -4,7 +4,7 @@ import "../../global.css";
 export default function Index() {
   return (
     <View style={styles.container}>
-      <Text className="text-red-500">
+      <Text className="text-red-500 bg-purple-400 border-l-red-100">
         Edit src/app/index.tsx to edit this screen.
       </Text>
     </View>
